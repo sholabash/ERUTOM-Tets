@@ -1,0 +1,160 @@
+:root {
+  --primary: #caa227;
+  --dark: #111827;
+  --muted: #6c757d;
+  --surface: #ffffff;
+  --surface-soft: #f8f9fa;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.7;
+  color: var(--dark);
+  background: #fff;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.site-header {
+  background: #fff;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.navbar-nav .nav-link {
+  color: var(--dark);
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: var(--primary);
+}
+
+.logo-img {
+  width: 56px;
+  height: auto;
+  object-fit: contain;
+}
+
+.hero-section {
+  background: var(--surface-soft);
+}
+
+.hero-copy h1 {
+  font-size: clamp(2.5rem, 4vw, 3.8rem);
+  line-height: 1.05;
+  margin-bottom: 1.4rem;
+}
+
+.eyebrow {
+  color: var(--primary);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.85rem;
+}
+
+.lead {
+  color: #444;
+  max-width: 38rem;
+}
+
+.hero-actions .btn {
+  min-width: 190px;
+}
+
+.section-title h2 {
+  font-size: clamp(2rem, 3vw, 2.7rem);
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.section-title i {
+  color: var(--primary);
+}
+
+.feature-card,
+.service-card {
+  background: var(--surface);
+  border: 1px solid #e9ecef;
+  border-radius: 1.2rem;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.feature-card:hover,
+.service-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 24px 50px rgba(15, 23, 42, 0.08);
+}
+
+.feature-icon,
+.service-icon {
+  width: 62px;
+  height: 62px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: rgba(202, 162, 39, 0.12);
+  color: var(--primary);
+  font-size: 1.4rem;
+}
+
+.feature-card h5,
+.service-card h5 {
+  font-size: 1.15rem;
+  margin-bottom: 0.9rem;
+}
+
+.feature-card p,
+.service-card p {
+  color: #495057;
+}
+
+.site-footer {
+  background: #111827;
+  color: #f8f9fa;
+}
+
+.site-footer p {
+  margin: 0;
+  color: #ced4da;
+}
+
+@media (max-width: 991.98px) {
+  .hero-copy {
+    text-align: center;
+  }
+
+  .hero-actions {
+    justify-content: center;
+    display: flex;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .navbar-nav {
+    gap: 0.75rem;
+  }
+
+  .navbar-nav .nav-link {
+    padding: 0.35rem 0;
+  }
+}

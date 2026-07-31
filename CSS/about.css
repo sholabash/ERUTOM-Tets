@@ -1,0 +1,96 @@
+ul {
+    list-style-type: none;
+    margin-left: 40px;
+    padding: 0px;
+    
+}
+
+ul li {
+    float: right;
+    margin-right: 50px;
+
+}
+
+ul li a {
+    display: block;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    font-size: 50px;
+    text-decoration: none;
+    margin-right: 40px;
+}
+ul li a:hover {
+    background-color:none
+}
+.container-fluid .cont1 {
+
+    height: 400px;
+    font-family: 'poppins';
+    background-color: goldenrod;
+    text-align: center;
+}
+.container-fluid .cont1 .visionheading h1 {
+    font-family: 'Poppins', sans-serif;
+    color: black;
+    font-size: 40px;
+    width: 917px;
+    text-decoration: none;
+    padding: 20px;
+    margin-left: 20px;
+    margin-top: 80px;
+}
+
+.cont1 .visioncontent  {
+    /* color: black; */
+    font-size: 20px;
+    text-decoration: none;
+    padding: 10px;
+    margin-left: 20px;
+}
+
+ .missionheading h1 {
+    font-family: 'Poppins', sans-serif;
+    color: black;
+    font-size: 40px;
+    text-decoration: none;
+    margin-left: 20px;
+    margin-top: 80px;
+    height: 100px;
+    padding: 20px;
+    
+}
+
+.cont2 .missioncontent p {
+   width: 400px;;
+    color: black;
+    font-size: 20px;
+    text-decoration: none;
+    padding: 10px;
+    margin-left: 20px;
+}
+
+.cont3 .heading h1 {
+    text-align: center;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+    font-size: 50px;
+    margin-top: 220px;
+}
+ .cont3 .aboutcontent p {
+    font-family: 'Poppins';
+    font-size: 20px;
+    text-decoration: none;
+    padding: 10px;
+    margin-left: 20px;
+    margin-top: 50px;
+}
+
+.container-fluid .cont4 {
+    text-align: center;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    padding: 20px;
+    height: 100px;
+    margin-top: 100px;
+}
